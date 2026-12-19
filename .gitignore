@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Data and trained models
+data/
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+
+# Experiment tracking
+mlruns/
+wandb/
+runs/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
